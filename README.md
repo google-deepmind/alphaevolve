@@ -85,6 +85,10 @@ export GEMINI_API_KEY=<your_api_key>
     - Circle packing:
     [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/google-deepmind/alphaevolve/blob/master/maths/circle_packing/verification.ipynb).
 
+    - [Local bounds for circle packing and signed autocorrelation](maths/local_bounds/README.md)
+      show how to rule out a target score within a neighborhood of a
+      construction. The saved certificates need only the Python standard library.
+
     - Erdös minimum overlap:
     [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/google-deepmind/alphaevolve/blob/master/maths/erdos_minimum_overlap/verification.ipynb).
 

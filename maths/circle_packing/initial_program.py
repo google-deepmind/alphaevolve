@@ -188,9 +188,11 @@ def maximize_radii_sum(
   ] + [(0.0, None), (0.0, None)]
 
   # Solve the linear program.
+  # HiGHS rejects values below 1e-10 and can fall back to 1e-7, which
+  # consumes the entire overlap guard used above.
   options = {
-      'primal_feasibility_tolerance': 1e-12,
-      'dual_feasibility_tolerance': 1e-12,
+      'primal_feasibility_tolerance': 1e-10,
+      'dual_feasibility_tolerance': 1e-10,
   }
   result = scipy.optimize.linprog(
       c,
