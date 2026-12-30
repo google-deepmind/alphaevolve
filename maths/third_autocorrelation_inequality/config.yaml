@@ -16,7 +16,7 @@ problem_spec:
       denominator = np.sum(sequence) ** 2
       if denominator < 0.01:
         return -np.inf
-      return -len(sequence) * np.max(abs(convolution)) / denominator
+      return -2 * len(sequence) * np.max(abs(convolution)) / denominator
 
     Your task is to write a search function that searches for the best sequence.
     Your search function has a time limit of 1000 seconds.
