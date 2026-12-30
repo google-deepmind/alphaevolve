@@ -79,6 +79,8 @@ export GEMINI_API_KEY=<your_api_key>
     _Note: To verify our best omega upper bound, you must download the
     `clean_level4.npz.xz` file from this repository to your local machine,
     and then upload it when prompted by the Colab notebook._
+    The [optional compact format](omega/COMPACT.md) stores fewer parameters
+    by reconstructing entropy bounds during verification.
 
 - `/maths`: The Colab notebook to verify the found solution for each problem can be opened via:
 
