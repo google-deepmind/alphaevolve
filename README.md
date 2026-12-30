@@ -135,6 +135,10 @@ export GEMINI_API_KEY=<your_api_key>
     - Standard rank:
     [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/google-deepmind/alphaevolve/blob/master/matmul_tensor_decompositions/verification_rank.ipynb).
 
+    - [Derive real multiplication formulas](matmul_tensor_decompositions/real_rank/README.md)
+      from the two complex standard-rank examples and verify the results with
+      exact integer arithmetic.
+
     - Support rank:
     [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/google-deepmind/alphaevolve/blob/master/matmul_tensor_decompositions/verification_support_rank.ipynb).
 
